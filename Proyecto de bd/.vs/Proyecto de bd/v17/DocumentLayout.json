@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|c:\\users\\dell\\onedrive\\escritorio\\proyecto bd\\proyecto de bd\\controllers\\medicamentoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|solutionrelative:controllers\\medicamentoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|solutionrelative:models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|c:\\users\\dell\\onedrive\\escritorio\\proyecto bd\\proyecto de bd\\models\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|solutionrelative:models\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|c:\\users\\dell\\onedrive\\escritorio\\proyecto bd\\proyecto de bd\\models\\devolucion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|solutionrelative:models\\devolucion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|c:\\users\\dell\\onedrive\\escritorio\\proyecto bd\\proyecto de bd\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|solutionrelative:models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|c:\\users\\dell\\onedrive\\escritorio\\proyecto bd\\proyecto de bd\\models\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|solutionrelative:models\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|c:\\users\\dell\\onedrive\\escritorio\\proyecto bd\\proyecto de bd\\models\\promocion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|solutionrelative:models\\promocion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|c:\\users\\dell\\onedrive\\escritorio\\proyecto bd\\proyecto de bd\\models\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|solutionrelative:models\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|c:\\users\\dell\\onedrive\\escritorio\\proyecto bd\\proyecto de bd\\models\\medicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|solutionrelative:models\\medicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|c:\\users\\dell\\onedrive\\escritorio\\proyecto bd\\proyecto de bd\\models\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|solutionrelative:models\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|c:\\users\\dell\\onedrive\\escritorio\\proyecto bd\\proyecto de bd\\models\\inventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|solutionrelative:models\\inventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|c:\\users\\dell\\onedrive\\escritorio\\proyecto bd\\proyecto de bd\\controllers\\accesocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|solutionrelative:controllers\\accesocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\views\\acceso\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|solutionrelative:views\\acceso\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\views\\acceso\\registrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46DFD023-0A71-41F1-A9D4-56BF4B34030B}|Proyecto de bd.csproj|solutionrelative:views\\acceso\\registrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MedicamentosController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Controllers\\MedicamentosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MedicamentosController.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Controllers\\MedicamentosController.cs",
+              "RelativeToolTip": "Controllers\\MedicamentosController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAqwC0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T21:29:57.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Devolucion.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Models\\Devolucion.cs",
+              "RelativeDocumentMoniker": "Models\\Devolucion.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Models\\Devolucion.cs",
+              "RelativeToolTip": "Models\\Devolucion.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAmwBsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T21:26:09.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DetalleVenta.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Models\\DetalleVenta.cs",
+              "RelativeDocumentMoniker": "Models\\DetalleVenta.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Models\\DetalleVenta.cs",
+              "RelativeToolTip": "Models\\DetalleVenta.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwBwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T21:25:34.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Factura.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Models\\Factura.cs",
+              "RelativeDocumentMoniker": "Models\\Factura.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Models\\Factura.cs",
+              "RelativeToolTip": "Models\\Factura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T21:24:56.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Venta.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Models\\Venta.cs",
+              "RelativeDocumentMoniker": "Models\\Venta.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Models\\Venta.cs",
+              "RelativeToolTip": "Models\\Venta.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBoAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T21:24:16.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Promocion.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Models\\Promocion.cs",
+              "RelativeDocumentMoniker": "Models\\Promocion.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Models\\Promocion.cs",
+              "RelativeToolTip": "Models\\Promocion.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwBsAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T21:23:43.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Proveedor.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Models\\Proveedor.cs",
+              "RelativeDocumentMoniker": "Models\\Proveedor.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Models\\Proveedor.cs",
+              "RelativeToolTip": "Models\\Proveedor.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBcAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T21:22:26.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Models\\Usuario.cs",
+              "RelativeToolTip": "Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T19:15:29.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Medicamento.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Models\\Medicamento.cs",
+              "RelativeDocumentMoniker": "Models\\Medicamento.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Models\\Medicamento.cs",
+              "RelativeToolTip": "Models\\Medicamento.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwBoAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T21:21:40.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Rol.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Models\\Rol.cs",
+              "RelativeDocumentMoniker": "Models\\Rol.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Models\\Rol.cs",
+              "RelativeToolTip": "Models\\Rol.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T21:20:51.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Inventario.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Models\\Inventario.cs",
+              "RelativeDocumentMoniker": "Models\\Inventario.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Models\\Inventario.cs",
+              "RelativeToolTip": "Models\\Inventario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T21:09:10.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Registrar.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Views\\Acceso\\Registrar.cshtml",
+              "RelativeDocumentMoniker": "Views\\Acceso\\Registrar.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Views\\Acceso\\Registrar.cshtml",
+              "RelativeToolTip": "Views\\Acceso\\Registrar.cshtml",
+              "ViewState": "AgIAANsAAAAAAAAAAAAAAN4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-28T00:27:20.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Views\\Acceso\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Acceso\\Login.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Views\\Acceso\\Login.cshtml",
+              "RelativeToolTip": "Views\\Acceso\\Login.cshtml",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAAANIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-07T21:56:07.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AccesoController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Controllers\\AccesoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccesoController.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Escritorio\\Proyecto bd\\Proyecto de bd\\Controllers\\AccesoController.cs",
+              "RelativeToolTip": "Controllers\\AccesoController.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAIAwwGEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T19:13:39.117Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
